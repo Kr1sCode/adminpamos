@@ -1,19 +1,19 @@
 # AdminPAMOS
 
 **AdminPAMOS** to appliance bastionu dostępu uprzywilejowanego **AdminPAM**: zamknięty system
-(Debian 13) z niezmienialnym `/usr` (dm-verity), podpisanym rozruchem (Secure Boot), danymi
+(Debian 13) dla Proxmox VE i Hyper-V z niezmienialnym `/usr` (dm-verity), podpisanym rozruchem (Secure Boot), danymi
 szyfrowanymi przez TPM 2.0, aktualizacjami A/B z automatycznym wycofaniem i menu konsoli zamiast
 powłoki.
 
-AdminPAM: bastion SSH i RDP z MFA (TOTP, klucze FIDO2 w portalu), integracją z Active Directory,
+AdminPAM: bastion SSH i RDP z MFA (TOTP, klucze FIDO2 w portalu), integracją z Active Directory i Microsoft Entra ID,
 dostępem na wniosek z zasadą czterech oczu, wstrzykiwaniem i rotacją haseł, nagrywaniem sesji,
 łańcuchem audytu odpornym na manipulację i eksportem do SIEM.
 
-To repozytorium zawiera wyłącznie **wydania** (instalator ISO, dyski qcow2/vhdx, paczki aktualizacji)
+To repozytorium zawiera wyłącznie **wydania** (instalator ISO dla Proxmox VE i Hyper-V, paczki aktualizacji)
 i **dokumentację**. Kod źródłowy jest prywatny.
 
 ## Pobranie i weryfikacja
-1. Pobierz z [Releases](../../releases) plik `.iso` (albo `.qcow2` / `.vhdx`) oraz `SHA256SUMS`,
+1. Pobierz z [Releases](../../releases) plik `.iso` oraz `SHA256SUMS`,
    `SHA256SUMS.gpg` i `updates.pub.gpg`.
 2. Sprawdź odcisk klucza z [docs/Keys.md](docs/Keys.md), potem:
    ```sh
@@ -22,6 +22,7 @@ i **dokumentację**. Kod źródłowy jest prywatny.
    ```
 
 ## Dokumentacja
+- [Wiki — pomoc dla administratora](../../wiki)
 - [Instalacja i pierwszy start](docs/Instalacja.md)
 - [Klucze i weryfikacja](docs/Keys.md)
 - [Bezpieczeństwo i zgłaszanie podatności](docs/Security.md)
